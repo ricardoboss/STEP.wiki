@@ -23,7 +23,7 @@ Follow these general steps to solve an error:
 
 # "My code behaves unexpectedly"
 
-If you don't understand something why your code behaves in a certain way try these steps to help debug your code:
+If you don't understand why your code behaves in a certain way, try these steps to help debug your code:
 
 1. Add `println()` statements to your code to see what values your variables have at certain points.
 2. Try to reproduce the problem in a smaller program.
