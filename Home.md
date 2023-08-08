@@ -1,7 +1,7 @@
 [releases page]: https://github.com/ricardoboss/STEP/releases
 [.NET 7]: https://dotnet.microsoft.com/download/dotnet/7.0
 [Visual Studio Code]: https://code.visualstudio.com/
-[Language Reference]: Language-Reference.md
+[Language Reference]: ./Language-Reference
 
 To get started using STEP, you first need to set up your computer.
 
