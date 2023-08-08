@@ -2,6 +2,8 @@
 [.NET 7]: https://dotnet.microsoft.com/download/dotnet/7.0
 [Visual Studio Code]: https://code.visualstudio.com/
 [Language Reference]: ./Language-Reference
+[Help]: ./Help
+[Discord server]: https://discord.gg/ySpmcdCqFN
 
 To get started using STEP, you first need to set up your computer.
 
@@ -42,3 +44,5 @@ This will run your program and print `Hello, world!` to the terminal.
 # Next steps
 
 Now that you have written your first STEP program, you can learn more about the language in the [Language Reference].
+
+If you run into any problems, check out the [Help] page of the wiki or ask for help on @ricardoboss' [Discord server] in the #step channel.
