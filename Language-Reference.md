@@ -1,5 +1,7 @@
 The STEP language is a simple, easy-to-learn language that is designed to be easy to use for beginners.
 
+# Language Anatomy
+
 ## Tokens
 
 The STEP language, like all programming languages, is made up of tokens.
